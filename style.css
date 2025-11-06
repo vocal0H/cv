@@ -1,0 +1,109 @@
+body {
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: "Fira Code", monospace;
+  margin: 0;
+  padding: 30px 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  width: 25cm;
+  height: auto;
+  margin: auto;
+  background: #161b22;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+}
+
+.top-section {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+img {
+  width: 280px;
+  height: 280px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #00ffff33;
+}
+
+.description {
+  background-color: #1f2933;
+  padding: 25px;
+  border-radius: 10px;
+  flex: 1;
+  color: #c9d1d9;
+  box-shadow: inset 0 0 10px #00ffff22;
+}
+
+h1 {
+  color: #00ffff;
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #00ffff;
+  font-size: 1.3em;
+  border-bottom: 1px solid #00ffff44;
+  padding-bottom: 4px;
+  margin-top: 25px;
+}
+
+p, li {
+  color: #e6edf3;
+  line-height: 1.6em;
+  font-size: 0.95em;
+}
+
+ul {
+  margin: 5px 0 15px 20px;
+}
+
+.informations {
+  display: flex;
+  gap: 20px;
+  background-color: #1a1f27;
+  padding: 20px;
+  border-radius: 10px;
+  flex-wrap: wrap;
+  box-shadow: inset 0 0 10px #00ffff22;
+}
+
+.colonne.gauche {
+  width: 25%;
+  background-color: #1e252f;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.colonne.droite {
+  flex: 1;
+  background-color: #161b22;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 900px) {
+  .informations {
+    flex-direction: column;
+  }
+  .colonne.gauche, .colonne.droite {
+    width: 100%;
+  }
+}
